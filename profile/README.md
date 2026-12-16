@@ -5,15 +5,7 @@
     width="150%"
   />
 </p>
-<p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/aa898ec2-c6b8-41a2-a77b-a754842c4a81"
-    alt="Image"
-    width="100%"
-  />
-</p>
 
-<p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset= "./assets/banner-dark.gif"> <img alt="A&W Pressure Washing — Middle Tennessee" src="https://github.com/user-attachments/assets/4fe2f79d-6dec-40e6-a6ec-0f508b1be16e" width="100%" /> </picture> </p>
 
 
 

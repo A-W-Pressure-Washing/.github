@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://estimate.awpressurewash.com" target="_blank" rel="noopener noreferrer">
+  <a href="https://book.awpressurewash.com" target="_blank" rel="noopener noreferrer">
     <img alt="Get a Free Estimate" src="./assets/cta-estimate.svg" height="40">
   </a>
 </p>
@@ -28,7 +28,7 @@
 <p align="center">
   <a href="mailto:sales@awpressurewash.com">sales@awpressurewash.com</a>
   &nbsp;•&nbsp;
-  <a href="tel:9312597963">(931)259-7963</a>
+  <a href="tel:19312597963">(931)259-7963</a>
 </p>
 
 <p align="center">

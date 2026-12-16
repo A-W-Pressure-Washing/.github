@@ -9,7 +9,6 @@
 
 
 
-<h1 align="center">A&W Pressure Washing &amp; Cleaning</h1>
 <p align="center">
   Middle Tennessee • Residential &amp; Commercial • Eco-Friendly • Veteran-Owned
 </p>

@@ -2,7 +2,7 @@
   <img
     src="https://github.com/user-attachments/assets/19f38886-0132-4f47-9e86-a76fcadc2baa"
     alt="logo-transparent-header"
-    width="1725px"
+    width="2250px"
   />
 </p>
 

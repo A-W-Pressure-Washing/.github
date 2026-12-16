@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:info@awpressurewash.com">info@awpressurewash.com</a>
+  <a href="mailto:sales@awpressurewash.com">sales@awpressurewash.com</a>
   &nbsp;•&nbsp;
   <a href="tel:+19312597963">(931) 259-7963</a>
 </p>
@@ -114,7 +114,7 @@ We showcase verified reviews on our site and social pages.
 
 - **Instant Estimate:** <a href="https://estimate.awpressurewash.com" target="_blank">Request online</a>  
 - **Phone/Text:** <a href="tel:+19312597963">(931) 259-7963</a>  
-- **Email:** <a href="mailto:info@awpressurewash.com">info@awpressurewash.com</a>
+- **Email:** <a href="mailto:sales@awpressurewash.com">sales@awpressurewash.com</a>
 
 You’ll receive confirmation plus optional reminder notifications.
 
@@ -133,7 +133,7 @@ Documentation available upon request.
 ## 🤝 Partnerships & Collabs
 
 We partner with realtors, property managers, HOAs, and contractors for scheduled maintenance, turn-ready cleanings, and seasonal refreshes.  
-**Contact:** info@awpressurewash.com
+**Contact:** sales@awpressurewash.com
 
 ---
 

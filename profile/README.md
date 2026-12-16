@@ -28,7 +28,7 @@
 <p align="center">
   <a href="mailto:sales@awpressurewash.com">sales@awpressurewash.com</a>
   &nbsp;•&nbsp;
-  <a href="+19312597963">[Call Us](tel:+19312597963)</a>
+  <a href="tel:9312597963">(931)259-7963</a>
 </p>
 
 <p align="center">
